@@ -1,0 +1,11 @@
+:3000 {
+    # Handle all API traffic
+    handle /api/* {
+        reverse_proxy backend:3001
+    }
+
+    # Handle everything else (the Frontend)
+    handle {
+        reverse_proxy frontend:5173
+    }
+}

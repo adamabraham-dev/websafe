@@ -1,0 +1,126 @@
+.websafe-ratings-page {
+  margin-top: 80px;
+  margin-left: 5%;
+  margin-right: 5%;
+  padding: 40px;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.websafe-ratings-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.websafe-ratings-header h1 {
+  font-size: 3em;
+  font-weight: 700;
+  background: linear-gradient(135deg, #64c8ff 0%, #4da8ff 50%, #3d88ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 10px 0;
+  letter-spacing: -1px;
+}
+
+.websafe-ratings-header p {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1.1em;
+  margin: 0;
+}
+
+.websafe-ratings-section {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(100, 200, 255, 0.15);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.websafe-ratings-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: transparent;
+}
+
+.websafe-ratings-table thead th {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.75em;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid rgba(100, 200, 255, 0.1);
+}
+
+.websafe-ratings-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.websafe-ratings-table tbody tr:hover {
+  background: rgba(100, 200, 255, 0.05);
+}
+
+.websafe-ratings-table tbody td {
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95em;
+}
+
+.websafe-ratings-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.websafe-ratings-domain-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.websafe-ratings-domain img {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.websafe-ratings-star-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.websafe-ratings-star {
+  color: rgba(255, 255, 255, 0.15);
+  font-size: 1.1em;
+}
+
+.websafe-ratings-star--filled {
+  color: #ffd700;
+}
+
+.websafe-ratings-time {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.85em;
+}
+
+.websafe-ratings-empty {
+  color: rgba(255, 255, 255, 0.35);
+  font-style: italic;
+  text-align: center;
+  padding: 20px 0;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .websafe-ratings-page {
+    margin-left: 3%;
+    margin-right: 3%;
+    padding: 20px;
+  }
+}

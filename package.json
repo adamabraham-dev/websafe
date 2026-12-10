@@ -1,0 +1,12 @@
+{
+  "name": "websafe",
+  "private": true,
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "start": "node scripts/start-local.mjs",
+    "seed": "cd backend && node scripts/seedAlternatives.js",
+    "test": "cd backend && npm test && cd ../frontend && npm test"
+  }
+}

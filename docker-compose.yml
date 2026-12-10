@@ -1,0 +1,35 @@
+services:
+  # 1. THE REVERSE PROXY (Gateway)
+  caddy:
+    image: caddy:latest
+    ports:
+      - "3000:3000"  # External Port 3000 (Required by COM2042)
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+    depends_on:
+      - frontend
+      - backend
+
+  # 2. THE BACKEND (API)
+  backend:
+    build: ./backend
+    env_file:
+      - path: ./backend/.env   # Optional: Gemini and Supabase keys
+        required: false
+    # No "ports" needed here because Caddy handles the entry point
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+
+  # 3. THE FRONTEND (UI)
+  frontend:
+    build: ./frontend
+    env_file:
+      - path: ./frontend/.env
+        required: false
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      - VITE_API_URL=/api
+      - BACKEND_URL=http://backend:3001
